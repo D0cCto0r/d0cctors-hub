@@ -1,2 +1,2 @@
-1.0-2026.11.30.4
-https://github.com/D0cCto0r/d0cctors-hub/releases/download/v1.0-2026.11.30.4/launcher.exe
+1.0-2026.11.30.5
+https://github.com/D0cCto0r/d0cctors-hub/releases/download/v1.0-2026.11.30.5/launcher.exe
